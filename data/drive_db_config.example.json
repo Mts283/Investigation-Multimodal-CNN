@@ -1,0 +1,11 @@
+{
+  "project_folder_id": "<GOOGLE_DRIVE_PROJECT_FOLDER_ID>",
+  "db_folder_id": "<GOOGLE_DRIVE_DB_FOLDER_ID>",
+  "images_folder_id": "<GOOGLE_DRIVE_IMAGES_FOLDER_ID>",
+  "manual_folder_id": "<GOOGLE_DRIVE_MANUAL_IMAGES_FOLDER_ID>",
+  "archives_folder_id": "<GOOGLE_DRIVE_ARCHIVES_FOLDER_ID>",
+  "spreadsheet_id": "<GOOGLE_SHEETS_SPREADSHEET_ID>",
+  "sqlite_file_id": "",
+  "master_jsonl_file_id": "",
+  "archives": {}
+}

@@ -1,0 +1,24 @@
+[project]
+name = "investigation-multimodal-cnn"
+version = "0.1.0"
+description = "Clasificador multimodal de platos (Visión ConvNeXt + PNL mDeBERTa-v3 + LoRA + Gated Multimodal Unit) con desambiguación interactiva, búsqueda web ciega y asistente Ollama Gemma 4."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+exclude = [
+    ".git",
+    ".venv",
+    "venv",
+    "runs",
+    "data",
+    "docs/superpowers",
+    ".gradio",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]
